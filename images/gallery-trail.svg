@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="A winding mountain trail">
+  <rect width="600" height="450" fill="#e8ddca"/>
+  <path d="M0 300 L180 150 L360 300 Z" fill="#16504f"/>
+  <path d="M260 300 L470 130 L600 300 Z" fill="#0f3d3e"/>
+  <rect y="300" width="600" height="150" fill="#1f6b69"/>
+  <path d="M300 450 Q280 360 340 320 Q400 290 360 300" fill="none" stroke="#e8ddca" stroke-width="14" stroke-linecap="round"/>
+</svg>

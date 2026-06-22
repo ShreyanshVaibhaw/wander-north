@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Fjordland cliffs and still water">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe3e0"/><stop offset="1" stop-color="#f0e9da"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f6b69"/><stop offset="1" stop-color="#0a2c2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <path d="M0 250 L120 90 L210 250 Z" fill="#16504f"/>
+  <path d="M170 250 L320 60 L470 250 Z" fill="#0f3d3e"/>
+  <path d="M380 250 L520 120 L600 250 L600 250 Z" fill="#16504f"/>
+  <rect y="250" width="600" height="150" fill="url(#water)"/>
+  <path d="M0 270 Q150 285 300 270 T600 272 L600 400 L0 400 Z" fill="#0a2c2d" opacity="0.5"/>
+</svg>

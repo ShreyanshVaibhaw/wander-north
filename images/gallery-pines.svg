@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Frosted pine forest">
+  <rect width="600" height="450" fill="#cdbf9e"/>
+  <rect y="320" width="600" height="130" fill="#0f3d3e"/>
+  <g fill="#16504f"><path d="M120 340 l34 -120 l34 120 Z"/><path d="M260 350 l40 -150 l40 150 Z"/><path d="M420 340 l36 -130 l36 130 Z"/></g>
+  <g fill="#0a2c2d"><path d="M60 360 l24 -80 l24 80 Z"/><path d="M340 360 l26 -90 l26 90 Z"/><path d="M500 360 l24 -84 l24 84 Z"/></g>
+</svg>

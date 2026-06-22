@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Mirror-still fjord at dawn">
+  <defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6b69"/><stop offset="1" stop-color="#0a2c2d"/></linearGradient></defs>
+  <rect width="600" height="450" fill="#dCe7e2"/>
+  <path d="M0 240 L150 90 L300 240 Z" fill="#0f3d3e"/>
+  <path d="M250 240 L430 110 L600 240 Z" fill="#16504f"/>
+  <rect y="240" width="600" height="210" fill="url(#gf)"/>
+</svg>

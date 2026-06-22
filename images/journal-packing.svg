@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-label="Packed gear for a northern trip">
+  <rect width="600" height="380" fill="#f0e9da"/>
+  <rect x="180" y="90" width="240" height="200" rx="16" fill="#16504f"/>
+  <rect x="210" y="60" width="180" height="50" rx="14" fill="#0f3d3e"/>
+  <rect x="260" y="40" width="80" height="34" rx="10" fill="#c9a35b"/>
+  <line x1="180" y1="180" x2="420" y2="180" stroke="#0a2c2d" stroke-width="6"/>
+</svg>

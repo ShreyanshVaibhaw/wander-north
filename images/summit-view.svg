@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Panorama from the fjordland summit">
+  <defs><linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd6d0"/><stop offset="1" stop-color="#f0e9da"/></linearGradient></defs>
+  <rect width="600" height="400" fill="url(#sv)"/>
+  <circle cx="500" cy="80" r="40" fill="#f7f2e8"/>
+  <path d="M0 260 L120 150 L240 260 Z" fill="#1f6b69" opacity="0.4"/>
+  <path d="M160 260 L340 120 L520 260 Z" fill="#16504f" opacity="0.7"/>
+  <path d="M380 260 L520 170 L600 260 Z" fill="#0f3d3e"/>
+  <path d="M0 260 L600 260 L600 400 L0 400 Z" fill="#0a2c2d"/>
+  <path d="M280 200 L300 150 L320 200 Z" fill="#fdfbf6"/>
+</svg>

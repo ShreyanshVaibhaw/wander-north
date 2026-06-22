@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Aurora hunt under starry skies">
+  <defs><linearGradient id="ta" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fd29a" stop-opacity="0.8"/><stop offset="1" stop-color="#1f6b69" stop-opacity="0"/></linearGradient></defs>
+  <rect width="600" height="400" fill="#06222a"/>
+  <g fill="#fdfbf6"><circle cx="100" cy="60" r="1.4"/><circle cx="260" cy="40" r="1"/><circle cx="420" cy="70" r="1.5"/><circle cx="520" cy="100" r="1.1"/></g>
+  <path d="M30 200 Q200 80 360 200 T590 160 L590 280 Q380 220 200 280 T30 300 Z" fill="url(#ta)"/>
+  <rect y="300" width="600" height="100" fill="#04161b"/>
+</svg>

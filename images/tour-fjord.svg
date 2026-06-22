@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="A small boat crossing a fjord">
+  <defs><linearGradient id="tf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16504f"/><stop offset="1" stop-color="#0a2c2d"/></linearGradient></defs>
+  <rect width="600" height="400" fill="#cfe3e0"/>
+  <path d="M0 220 L160 70 L300 220 Z" fill="#0f3d3e"/>
+  <path d="M260 220 L440 90 L600 220 Z" fill="#16504f"/>
+  <rect y="220" width="600" height="180" fill="url(#tf)"/>
+  <path d="M250 320 q40 18 80 0 l-12 26 q-28 10 -56 0 Z" fill="#e8ddca"/>
+  <rect x="286" y="300" width="3" height="24" fill="#fdfbf6"/>
+</svg>

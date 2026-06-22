@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="A warm cabin glowing at dusk">
+  <rect width="600" height="450" fill="#0a2c2d"/>
+  <path d="M0 260 L200 130 L400 260 Z" fill="#06222a"/>
+  <rect y="260" width="600" height="190" fill="#04161b"/>
+  <rect x="240" y="280" width="120" height="90" fill="#16504f"/>
+  <path d="M232 280 L300 240 L368 280 Z" fill="#0f3d3e"/>
+  <rect x="278" y="310" width="40" height="60" fill="#c9a35b"/>
+</svg>

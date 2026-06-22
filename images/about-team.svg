@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Wander North guides on a ridge">
+  <defs><linearGradient id="at" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3e0"/><stop offset="1" stop-color="#e8ddca"/></linearGradient></defs>
+  <rect width="600" height="450" fill="url(#at)"/>
+  <path d="M0 320 L180 180 L360 320 Z" fill="#16504f"/>
+  <path d="M250 320 L460 160 L600 320 Z" fill="#0f3d3e"/>
+  <rect y="320" width="600" height="130" fill="#1f6b69"/>
+  <g fill="#0a2c2d"><circle cx="250" cy="300" r="16"/><rect x="236" y="316" width="28" height="40" rx="8"/><circle cx="320" cy="300" r="16"/><rect x="306" y="316" width="28" height="40" rx="8"/></g>
+</svg>

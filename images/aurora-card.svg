@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Aurora ribbons over the coast">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06222a"/><stop offset="1" stop-color="#0a2c2d"/>
+    </linearGradient>
+    <linearGradient id="aur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7be0b0" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3fd29a" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#1f6b69" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#night)"/>
+  <g fill="#fdfbf6"><circle cx="80" cy="60" r="1.5"/><circle cx="200" cy="40" r="1"/><circle cx="350" cy="70" r="1.6"/><circle cx="500" cy="50" r="1.2"/><circle cx="540" cy="110" r="1"/><circle cx="120" cy="120" r="1"/></g>
+  <path d="M40 220 Q160 60 300 180 T580 130 L580 260 Q420 200 280 280 T40 300 Z" fill="url(#aur)" opacity="0.9"/>
+  <path d="M20 260 Q200 120 360 240 T600 200 L600 320 Q400 260 220 320 T20 340 Z" fill="url(#aur)" opacity="0.55"/>
+  <rect y="320" width="600" height="80" fill="#06222a"/>
+  <path d="M0 330 L90 300 L180 330 L270 305 L360 330 L450 302 L540 330 L600 312 L600 400 L0 400 Z" fill="#04161b"/>
+</svg>

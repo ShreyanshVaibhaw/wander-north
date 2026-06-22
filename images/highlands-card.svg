@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Pine highlands ridgelines">
+  <defs>
+    <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8ddca"/><stop offset="1" stop-color="#cdbf9e"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#hsky)"/>
+  <circle cx="470" cy="90" r="44" fill="#f7f2e8"/>
+  <path d="M0 300 L150 180 L300 300 Z" fill="#1f6b69" opacity="0.5"/>
+  <path d="M150 300 L330 150 L520 300 Z" fill="#16504f" opacity="0.7"/>
+  <path d="M350 300 L500 200 L600 300 Z" fill="#0f3d3e"/>
+  <rect y="300" width="600" height="100" fill="#0a2c2d"/>
+  <g fill="#06222a">
+    <path d="M60 300 l14 -40 l14 40 Z"/><path d="M140 305 l16 -48 l16 48 Z"/>
+    <path d="M260 305 l14 -42 l14 42 Z"/><path d="M420 305 l18 -52 l18 52 Z"/>
+    <path d="M520 305 l14 -40 l14 40 Z"/>
+  </g>
+</svg>
